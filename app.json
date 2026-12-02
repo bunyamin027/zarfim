@@ -42,7 +42,7 @@
         "resizeMode": "contain"
       },
       "package": "com.zarfim.app",
-      "versionCode": 12,
+      "versionCode": 13,
       "predictiveBackGestureEnabled": false
     },
     "web": {
