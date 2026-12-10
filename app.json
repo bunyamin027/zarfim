@@ -2,7 +2,7 @@
   "expo": {
     "name": "Zarfım",
     "slug": "zarfim",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "zarfim",
@@ -21,7 +21,7 @@
       "config": {
         "usesNonExemptEncryption": false
       },
-      "buildNumber": "13",
+      "buildNumber": "14",
       "splash": {
         "backgroundColor": "#1C2541",
         "image": "./assets/images/splash-icon.png",
@@ -42,7 +42,7 @@
         "resizeMode": "contain"
       },
       "package": "com.zarfim.app",
-      "versionCode": 13,
+      "versionCode": 14,
       "predictiveBackGestureEnabled": false
     },
     "web": {
